@@ -47,5 +47,5 @@ Made with ❤️ by **Satender Kumar**
 
 🌐 Portfolio: satenderkumar.com
 
-📧 Email: sk@satenderkumar.com
+📧 Email: satenderkumar.analyst@gmail.com
 
