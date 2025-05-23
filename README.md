@@ -4,7 +4,7 @@ Understanding cybersecurity doesn't have to be complicated.
 
 **Explore an interactive, visual, and beginner-friendly explanation of firewalls** – the digital gatekeepers that protect your computer and network from unwanted traffic. Perfect for students, educators, IT newcomers, and visual learners.
 
-👉 **Live Demo**: [https://v0-tcp-vs-udp-explained.vercel.app/](https://v0-tcp-vs-udp-explained.vercel.app/)
+👉 **Live Demo**: https://v0-firewall-explained.vercel.app/
 
 ---
 
